@@ -20,3 +20,4 @@ owner: piotr kowalski
 | 13 | Anna Kabzińska | https://github.com/anna-kbz/wdp-2026-kabzinska |
 | 14 | Dawid Chustecki | https://github.com/DawidCh2077/wdp-2026-chustecki |
 | 15 | Patryk Sadowski | https://github.com/patrikinho0/wdp-2026-sadowski |
+| 16 | Wadim Kanicki| https://github.com/Kanicki/wdp-2026-Kanicki |
